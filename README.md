@@ -1,1 +1,1 @@
-# Adidas-Sales-Analysis-Using-Power-Bi-
+# Adidas-Sales-Analysis-Power-Bi-
